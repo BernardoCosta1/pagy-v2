@@ -1,0 +1,1 @@
+import{N as e}from"./k5Wxj2ba.js";function p(){const t=e("pg-modo-app",()=>{try{return localStorage.getItem("pg-modo-app")!=="0"}catch{return!0}});return{ativo:t,definir:o=>{t.value=o;try{localStorage.setItem("pg-modo-app",o?"1":"0")}catch{}}}}export{p as u};
