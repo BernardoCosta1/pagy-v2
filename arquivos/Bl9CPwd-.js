@@ -1,1 +1,0 @@
-import{N as e}from"./Duz-uy6x.js";const a=()=>e("perfilEu",()=>({bio:"Lendo devagar e anotando tudo. Brasileiros primeiro.",cidade:"Lajeado, RS",link:"",generos:["Romance","Realismo mágico"]}));export{a as u};
